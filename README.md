@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| Name:  LILITH ADIHTYA P| | Reg. No.: 26017006 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| Date: 3/12/2026 | | Batch / Section: B.E CSE | |
 
 ---
 
@@ -46,8 +46,9 @@ To control the status of the given lamp by using two-way switches.
 ## A. DIRECT CONNECTION
 
 ### Circuit diagram
+<img width="1538" height="1068" alt="WhatsApp Image 2026-12-03 at 5 47 03 PM" src="https://github.com/user-attachments/assets/220e1336-a533-4d0c-b948-3f8e9f97a185" />
 
-*[ Insert the direct connection circuit diagram here ]*
+
 
 **Figure 1:** Staircase wiring – direct connection
 
@@ -57,16 +58,17 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | OFF|OFF|ON |
+| 2 | OFF|ON |OFF |
+| 3 | ON|OFF |OFF |
+| 4 | ON|ON |ON |
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
+<img width="1600" height="964" alt="image" src="https://github.com/user-attachments/assets/98c826ca-93cc-4433-b6d7-3809207b1f74" />
 
-*[ Insert the cross connection circuit diagram here ]*
+
 
 **Figure 2:** Staircase wiring – cross connection
 
@@ -76,24 +78,25 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF | OFF |OFF|
+| 2 |OFF |ON |ON |
+| 3 |ON |OFF |ON |
+| 4 |ON |ON |ON |
 
 ## SIMULATION USING PROTEUS
 
 Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
 
 ### A. Direct connection – simulation
+<img width="1600" height="841" alt="BEEE EXPT-03 LIGHT GLOW" src="https://github.com/user-attachments/assets/864b1fa6-d412-4e7a-a995-f1666ca1fa48" />
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
+<img width="1600" height="841" alt="BEEE EXPT-03 LIGHT GLOW" src="https://github.com/user-attachments/assets/8052c7fb-d970-466b-a34d-db748158669a" />
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
 
 **Figure 4:** Proteus simulation – cross connection
 
